@@ -72,13 +72,13 @@ file that was distributed with this source code.
             height: 12px;
             text-align: center;
             opacity: .25;
-            background-color: #8B7355;
+            background-color: var(--color-primary);
             border-radius: 50%;
         }
 
         .slick-dots li.slick-active button:before {
             opacity: .75;
-            background-color: #8B7355;
+            background-color: var(--color-primary);
         }
 
         .slick-dots li button.thumbnail img {
@@ -86,10 +86,10 @@ file that was distributed with this source code.
             height: 0;
         }
 
-        /* ===== Saga Marche Custom Styles ===== */
         .saga-hero-overlay {
             position: relative;
         }
+
         .saga-hero-overlay::after {
             content: '';
             position: absolute;
@@ -107,17 +107,19 @@ file that was distributed with this source code.
             padding: 0 20px;
             text-align: center;
         }
+
         .saga-concept__title {
             font-size: 14px;
             letter-spacing: 4px;
-            color: #8B7355;
+            color: var(--color-primary);
             margin-bottom: 16px;
             font-weight: normal;
         }
+
         .saga-concept__text {
             font-size: 15px;
             line-height: 2;
-            color: #5a5a5a;
+            color: var(--color-text-light);
         }
 
         .saga-categories {
@@ -125,48 +127,55 @@ file that was distributed with this source code.
             margin: 60px auto 0;
             padding: 0 20px;
         }
+
         .saga-categories__heading {
             text-align: center;
             font-size: 13px;
             letter-spacing: 4px;
-            color: #8B7355;
+            color: var(--color-primary);
             margin-bottom: 30px;
             font-weight: normal;
         }
+
         .saga-categories__grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
             gap: 16px;
         }
+
         .saga-categories__item {
-            background: #FAF8F5;
-            border: 1px solid #E8E2D9;
+            background: var(--color-bg-warm);
+            border: 1px solid var(--color-border);
             border-radius: 8px;
             padding: 28px 16px;
             text-align: center;
             text-decoration: none;
-            color: #5a5a5a;
-            transition: all 0.3s ease;
+            color: var(--color-text-light);
+            transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease, color 0.3s ease;
         }
+
         .saga-categories__item:hover {
-            background: #F5F0EA;
+            background: var(--color-bg-warm-dark);
             box-shadow: 0 4px 12px rgba(139, 115, 85, 0.1);
             transform: translateY(-2px);
-            color: #8B7355;
+            color: var(--color-primary);
             text-decoration: none;
         }
+
         .saga-categories__icon {
             font-size: 28px;
             margin-bottom: 12px;
             display: block;
         }
+
         .saga-categories__name {
             font-size: 14px;
             font-weight: bold;
         }
+
         .saga-categories__count {
             font-size: 11px;
-            color: #aaa;
+            color: var(--color-text-subtle);
             margin-top: 4px;
         }
 
@@ -175,17 +184,19 @@ file that was distributed with this source code.
             margin: 60px auto;
             padding: 40px 20px;
             text-align: center;
-            background: linear-gradient(135deg, #FAF8F5 0%, #F5F0EA 100%);
+            background: linear-gradient(135deg, var(--color-bg-warm) 0%, var(--color-bg-warm-dark) 100%);
             border-radius: 12px;
         }
+
         .saga-message__title {
             font-size: 18px;
-            color: #8B7355;
+            color: var(--color-primary);
             margin-bottom: 12px;
         }
+
         .saga-message__text {
             font-size: 14px;
-            color: #777;
+            color: var(--color-text-muted);
             line-height: 1.8;
         }
 
@@ -230,7 +241,7 @@ file that was distributed with this source code.
         <p class="saga-concept__text">
             佐賀には、長い歴史の中で育まれた「本当にいいもの」があります。<br>
             職人の手仕事、豊かな自然の恵み、受け継がれる伝統の味。<br>
-            Saga Marcheは、そんな佐賀の宝物を全国の食卓へお届けします。
+            EC-SAGAは、そんな佐賀の宝物を全国の食卓へお届けします。
         </p>
     </div>
 
@@ -239,22 +250,22 @@ file that was distributed with this source code.
         <p class="saga-categories__heading">CATEGORIES</p>
         <div class="saga-categories__grid">
             <a href="{{ url('product_list') }}?category_id=1" class="saga-categories__item">
-                <span class="saga-categories__icon"><i class="fas fa-cookie-bite" style="color:#C4956A"></i></span>
+                <span class="saga-categories__icon"><i class="fas fa-cookie-bite saga-icon--sweets"></i></span>
                 <div class="saga-categories__name">和菓子・スイーツ</div>
                 <div class="saga-categories__count">丸ぼうろ、小城羊羹 ほか</div>
             </a>
             <a href="{{ url('product_list') }}?category_id=2" class="saga-categories__item">
-                <span class="saga-categories__icon"><i class="fas fa-drumstick-bite" style="color:#B85C5C"></i></span>
+                <span class="saga-categories__icon"><i class="fas fa-drumstick-bite saga-icon--beef"></i></span>
                 <div class="saga-categories__name">佐賀牛・肉類</div>
                 <div class="saga-categories__count">サーロイン、ハンバーグ ほか</div>
             </a>
             <a href="{{ url('product_list') }}?category_id=3" class="saga-categories__item">
-                <span class="saga-categories__icon"><i class="fas fa-mug-hot" style="color:#5B7FA5"></i></span>
+                <span class="saga-categories__icon"><i class="fas fa-mug-hot saga-icon--pottery"></i></span>
                 <div class="saga-categories__name">有田焼・伊万里焼</div>
                 <div class="saga-categories__count">飯碗、小皿 ほか</div>
             </a>
             <a href="{{ url('product_list') }}?category_id=4" class="saga-categories__item">
-                <span class="saga-categories__icon"><i class="fas fa-leaf" style="color:#6B8E5A"></i></span>
+                <span class="saga-categories__icon"><i class="fas fa-leaf saga-icon--nori"></i></span>
                 <div class="saga-categories__name">佐賀海苔・乾物</div>
                 <div class="saga-categories__count">味付のり、焼きのり ほか</div>
             </a>

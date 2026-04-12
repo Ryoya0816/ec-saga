@@ -1,0 +1,208 @@
+:root {
+    --color-primary: #8B7355;
+    --color-primary-dark: #7A6248;
+    --color-primary-light: #C4956A;
+    --color-accent-red: #B85C5C;
+    --color-accent-blue: #5B7FA5;
+    --color-accent-green: #6B8E5A;
+    --color-text: #4A4A4A;
+    --color-text-light: #5a5a5a;
+    --color-text-muted: #777;
+    --color-text-subtle: #aaa;
+    --color-bg: #FDFCFA;
+    --color-bg-warm: #FAF8F5;
+    --color-bg-warm-dark: #F5F0EA;
+    --color-border: #E8E2D9;
+    --color-footer-bg: #3E3529;
+    --color-footer-text: #D4C8B8;
+    --font-display: 'Georgia', 'Times New Roman', serif;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+/* ===== Header ===== */
+
+.ec-headerRole {
+    background: var(--color-bg-warm);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.ec-headerRole__title .ec-headerTitle__title a {
+    font-family: var(--font-display);
+    font-size: 28px;
+    letter-spacing: 3px;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.ec-headerRole__title .ec-headerTitle__subtitle {
+    font-size: 11px;
+    color: var(--color-text-subtle);
+    letter-spacing: 2px;
+    margin-top: 2px;
+}
+
+.ec-headerNaviRole {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.ec-headerNav__itemLink {
+    color: var(--color-text-light);
+}
+
+.ec-headerNav__itemLink:hover {
+    color: var(--color-primary);
+}
+
+/* ===== Buttons ===== */
+
+.ec-blockBtn--action,
+.ec-blockBtn--cancel,
+.ec-inlineBtn--action {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.ec-blockBtn--action:hover,
+.ec-inlineBtn--action:hover {
+    background-color: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+}
+
+.ec-productRole__btn button,
+.add-cart {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #fff;
+}
+
+.ec-productRole__btn button:hover,
+.add-cart:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* ===== Product Grid ===== */
+
+.ec-shelfGrid__item-image {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.ec-shelfGrid__item a {
+    color: var(--color-text);
+}
+
+.ec-shelfGrid__item a:hover {
+    color: var(--color-primary);
+}
+
+.ec-price .ec-price__price {
+    color: var(--color-accent-red);
+}
+
+/* ===== Breadcrumb / Headings ===== */
+
+.ec-breadcrumb {
+    background: transparent;
+}
+
+.ec-headingTitle {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-border);
+}
+
+/* ===== Links ===== */
+
+a {
+    color: var(--color-primary);
+}
+
+a:hover {
+    color: var(--color-primary-dark);
+}
+
+/* ===== Borders ===== */
+
+hr {
+    border-color: var(--color-border);
+}
+
+/* ===== Search ===== */
+
+.ec-headerSearch .ec-input input[type="search"] {
+    border-color: var(--color-border);
+    border-radius: 20px;
+}
+
+/* ===== Forms ===== */
+
+.ec-input input,
+.ec-select select,
+.ec-halfInput input,
+.ec-numberInput input,
+.ec-zipInput input,
+.ec-telInput input {
+    border-color: var(--color-border);
+}
+
+.ec-input input:focus,
+.ec-select select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 0.2rem rgba(139, 115, 85, 0.15);
+}
+
+/* ===== Footer ===== */
+
+.ec-footerRole {
+    background: var(--color-footer-bg);
+    color: var(--color-footer-text);
+}
+
+.ec-footerNavi__link a {
+    color: var(--color-footer-text);
+}
+
+.ec-footerNavi__link a:hover {
+    color: var(--color-bg-warm);
+}
+
+.ec-footerTitle__logo a {
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: var(--color-footer-text);
+}
+
+.ec-footerTitle__copyright {
+    color: var(--color-primary);
+    font-size: 11px;
+}
+
+.saga-footer-tagline {
+    text-align: center;
+    padding: 20px 0 0;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--color-primary);
+}
+
+/* ===== Category Icon Colors ===== */
+
+.saga-icon--sweets {
+    color: var(--color-primary-light);
+}
+
+.saga-icon--beef {
+    color: var(--color-accent-red);
+}
+
+.saga-icon--pottery {
+    color: var(--color-accent-blue);
+}
+
+.saga-icon--nori {
+    color: var(--color-accent-green);
+}

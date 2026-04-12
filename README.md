@@ -77,7 +77,7 @@ html/user_data/assets/css/
 
 ```bash
 # 1. リポジトリをクローン
-git clone https://github.com/Ryoya0816/ec-saga.git
+git clone git@github.com:Ryoya0816/ec-saga.git
 cd ec-saga
 
 # 2. Dockerコンテナを起動
