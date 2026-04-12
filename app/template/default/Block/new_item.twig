@@ -1,0 +1,46 @@
+{#
+This file is part of EC-CUBE
+
+Copyright(c) EC-CUBE CO.,LTD. All Rights Reserved.
+
+http://www.ec-cube.co.jp/
+
+For the full copyright and license information, please view the LICENSE
+file that was distributed with this source code.
+#}
+
+<div class="ec-role">
+    <div class="ec-newItemRole">
+        <div class="ec-newItemRole__list">
+            <div class="ec-newItemRole__listItem">
+                <div class="ec-newItemRole__listItemHeading ec-secHeading--tandem">
+                    <span class="ec-secHeading__en">NEW ITEM</span>
+                    <span class="ec-secHeading__line"></span>
+                    <span class="ec-secHeading__ja">新着商品</span>
+                    <a class="ec-inlineBtn--top" href="{{ url('product_list') }}">{{ 'front.block.new_item.more'|trans }}</a>
+                </div>
+            </div>
+            <div class="ec-newItemRole__listItem">
+                <a href="{{ url('product_detail', {'id': '1'}) }}">
+                    <img src="{{ asset('saga_marubolo.jpg', 'save_image') }}">
+                    <p class="ec-newItemRole__listItemTitle">佐賀錦 丸ぼうろ 12個入</p>
+                    <p class="ec-newItemRole__listItemPrice">¥1,080</p>
+                </a>
+            </div>
+            <div class="ec-newItemRole__listItem">
+                <a href="{{ url('product_detail', {'id': '3'}) }}">
+                    <img src="{{ asset('saga_beef_steak.jpg', 'save_image') }}">
+                    <p class="ec-newItemRole__listItemTitle">佐賀牛 サーロインステーキ 200g×2枚</p>
+                    <p class="ec-newItemRole__listItemPrice">¥10,800</p>
+                </a>
+            </div>
+            <div class="ec-newItemRole__listItem">
+                <a href="{{ url('product_detail', {'id': '5'}) }}">
+                    <img src="{{ asset('saga_arita_bowl.jpg', 'save_image') }}">
+                    <p class="ec-newItemRole__listItemTitle">有田焼 染付 飯碗ペアセット</p>
+                    <p class="ec-newItemRole__listItemPrice">¥5,500</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

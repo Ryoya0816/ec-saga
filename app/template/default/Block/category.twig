@@ -1,0 +1,42 @@
+{#
+This file is part of EC-CUBE
+
+Copyright(c) EC-CUBE CO.,LTD. All Rights Reserved.
+
+http://www.ec-cube.co.jp/
+
+For the full copyright and license information, please view the LICENSE
+file that was distributed with this source code.
+#}
+
+<div class="ec-categoryRole">
+    <div class="ec-role">
+        <div class="ec-secHeading">
+            <span class="ec-secHeading__en">CATEGORY</span>
+            <span class="ec-secHeading__line"></span>
+            <span class="ec-secHeading__ja">カテゴリ</span>
+        </div>
+        <div class="ec-categoryRole__list">
+            <div class="ec-categoryRole__listItem">
+                <a href="{{ url('product_list') }}?category_id=1">
+                    <img src="{{ asset('assets/img/top/saga_cat_sweets.jpg') }}" alt="和菓子・スイーツ">
+                </a>
+            </div>
+            <div class="ec-categoryRole__listItem">
+                <a href="{{ url('product_list') }}?category_id=2">
+                    <img src="{{ asset('assets/img/top/saga_cat_beef.jpg') }}" alt="佐賀牛・肉類">
+                </a>
+            </div>
+            <div class="ec-categoryRole__listItem">
+                <a href="{{ url('product_list') }}?category_id=3">
+                    <img src="{{ asset('assets/img/top/saga_cat_pottery.jpg') }}" alt="有田焼・伊万里焼">
+                </a>
+            </div>
+            <div class="ec-categoryRole__listItem">
+                <a href="{{ url('product_list') }}?category_id=4">
+                    <img src="{{ asset('assets/img/top/saga_cat_nori.jpg') }}" alt="佐賀海苔・乾物">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

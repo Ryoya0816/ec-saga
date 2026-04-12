@@ -1,0 +1,272 @@
+{#
+This file is part of EC-CUBE
+
+Copyright(c) EC-CUBE CO.,LTD. All Rights Reserved.
+
+http://www.ec-cube.co.jp/
+
+For the full copyright and license information, please view the LICENSE
+file that was distributed with this source code.
+#}
+{% extends 'default_frame.twig' %}
+
+{% set body_class = 'front_page' %}
+
+{% block stylesheet %}
+    <style>
+        .slick-slider {
+            margin-bottom: 30px;
+        }
+
+        .slick-dots {
+            position: absolute;
+            bottom: -45px;
+            display: block;
+            width: 100%;
+            padding: 0;
+            list-style: none;
+            text-align: center;
+        }
+
+        .slick-dots li {
+            position: relative;
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            margin: 0 5px;
+            padding: 0;
+            cursor: pointer;
+        }
+
+        .slick-dots li button {
+            font-size: 0;
+            line-height: 0;
+            display: block;
+            width: 20px;
+            height: 20px;
+            padding: 5px;
+            cursor: pointer;
+            color: transparent;
+            border: 0;
+            outline: none;
+            background: transparent;
+        }
+
+        .slick-dots li button:hover,
+        .slick-dots li button:focus {
+            outline: none;
+        }
+
+        .slick-dots li button:hover:before,
+        .slick-dots li button:focus:before {
+            opacity: 1;
+        }
+
+        .slick-dots li button:before {
+            content: " ";
+            line-height: 20px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 12px;
+            height: 12px;
+            text-align: center;
+            opacity: .25;
+            background-color: #8B7355;
+            border-radius: 50%;
+        }
+
+        .slick-dots li.slick-active button:before {
+            opacity: .75;
+            background-color: #8B7355;
+        }
+
+        .slick-dots li button.thumbnail img {
+            width: 0;
+            height: 0;
+        }
+
+        /* ===== Saga Marche Custom Styles ===== */
+        .saga-hero-overlay {
+            position: relative;
+        }
+        .saga-hero-overlay::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 40%;
+            background: linear-gradient(transparent, rgba(139, 115, 85, 0.15));
+            pointer-events: none;
+        }
+
+        .saga-concept {
+            max-width: 800px;
+            margin: 60px auto 0;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .saga-concept__title {
+            font-size: 14px;
+            letter-spacing: 4px;
+            color: #8B7355;
+            margin-bottom: 16px;
+            font-weight: normal;
+        }
+        .saga-concept__text {
+            font-size: 15px;
+            line-height: 2;
+            color: #5a5a5a;
+        }
+
+        .saga-categories {
+            max-width: 960px;
+            margin: 60px auto 0;
+            padding: 0 20px;
+        }
+        .saga-categories__heading {
+            text-align: center;
+            font-size: 13px;
+            letter-spacing: 4px;
+            color: #8B7355;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+        .saga-categories__grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+        .saga-categories__item {
+            background: #FAF8F5;
+            border: 1px solid #E8E2D9;
+            border-radius: 8px;
+            padding: 28px 16px;
+            text-align: center;
+            text-decoration: none;
+            color: #5a5a5a;
+            transition: all 0.3s ease;
+        }
+        .saga-categories__item:hover {
+            background: #F5F0EA;
+            box-shadow: 0 4px 12px rgba(139, 115, 85, 0.1);
+            transform: translateY(-2px);
+            color: #8B7355;
+            text-decoration: none;
+        }
+        .saga-categories__icon {
+            font-size: 28px;
+            margin-bottom: 12px;
+            display: block;
+        }
+        .saga-categories__name {
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .saga-categories__count {
+            font-size: 11px;
+            color: #aaa;
+            margin-top: 4px;
+        }
+
+        .saga-message {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 40px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #FAF8F5 0%, #F5F0EA 100%);
+            border-radius: 12px;
+        }
+        .saga-message__title {
+            font-size: 18px;
+            color: #8B7355;
+            margin-bottom: 12px;
+        }
+        .saga-message__text {
+            font-size: 14px;
+            color: #777;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 767px) {
+            .saga-categories__grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .saga-concept { margin-top: 40px; }
+            .saga-categories { margin-top: 40px; }
+            .saga-message { margin: 40px 20px; }
+        }
+    </style>
+{% endblock %}
+
+{% block javascript %}
+    <script>
+        $(function() {
+            $('.main_visual').slick({
+                dots: true,
+                arrows: false,
+                autoplay: true,
+                speed: 300
+            });
+        });
+    </script>
+{% endblock javascript %}
+
+{% block main %}
+    <div class="ec-sliderRole saga-hero-overlay">
+        <div class="main_visual">
+            <div class="item slick-slide"><img src="{{ asset('assets/img/top/img_hero_pc01.jpg') }}" alt="佐賀インターナショナルバルーンフェスタ"></div>
+            <div class="item slick-slide"><img src="{{ asset('assets/img/top/img_hero_pc02.jpg') }}" alt="大川内山の窯元の街並み"></div>
+            <div class="item slick-slide"><img src="{{ asset('assets/img/top/img_hero_pc03.jpg') }}" alt="呼子のイカの一夜干し"></div>
+            <div class="item slick-slide"><img src="{{ asset('assets/img/top/img_hero_pc04.jpg') }}" alt="有明海のムツゴロウ"></div>
+            <div class="item slick-slide"><img src="{{ asset('assets/img/top/img_hero_pc05.jpg') }}" alt="浜野浦の棚田の夕日"></div>
+        </div>
+    </div>
+
+    {# コンセプトセクション #}
+    <div class="saga-concept">
+        <p class="saga-concept__title">CONCEPT</p>
+        <p class="saga-concept__text">
+            佐賀には、長い歴史の中で育まれた「本当にいいもの」があります。<br>
+            職人の手仕事、豊かな自然の恵み、受け継がれる伝統の味。<br>
+            Saga Marcheは、そんな佐賀の宝物を全国の食卓へお届けします。
+        </p>
+    </div>
+
+    {# カテゴリセクション #}
+    <div class="saga-categories">
+        <p class="saga-categories__heading">CATEGORIES</p>
+        <div class="saga-categories__grid">
+            <a href="{{ url('product_list') }}?category_id=1" class="saga-categories__item">
+                <span class="saga-categories__icon"><i class="fas fa-cookie-bite" style="color:#C4956A"></i></span>
+                <div class="saga-categories__name">和菓子・スイーツ</div>
+                <div class="saga-categories__count">丸ぼうろ、小城羊羹 ほか</div>
+            </a>
+            <a href="{{ url('product_list') }}?category_id=2" class="saga-categories__item">
+                <span class="saga-categories__icon"><i class="fas fa-drumstick-bite" style="color:#B85C5C"></i></span>
+                <div class="saga-categories__name">佐賀牛・肉類</div>
+                <div class="saga-categories__count">サーロイン、ハンバーグ ほか</div>
+            </a>
+            <a href="{{ url('product_list') }}?category_id=3" class="saga-categories__item">
+                <span class="saga-categories__icon"><i class="fas fa-mug-hot" style="color:#5B7FA5"></i></span>
+                <div class="saga-categories__name">有田焼・伊万里焼</div>
+                <div class="saga-categories__count">飯碗、小皿 ほか</div>
+            </a>
+            <a href="{{ url('product_list') }}?category_id=4" class="saga-categories__item">
+                <span class="saga-categories__icon"><i class="fas fa-leaf" style="color:#6B8E5A"></i></span>
+                <div class="saga-categories__name">佐賀海苔・乾物</div>
+                <div class="saga-categories__count">味付のり、焼きのり ほか</div>
+            </a>
+        </div>
+    </div>
+
+    {# メッセージセクション #}
+    <div class="saga-message">
+        <h2 class="saga-message__title">大切な人への贈り物に</h2>
+        <p class="saga-message__text">
+            お中元・お歳暮・お祝いなど、佐賀の名産品は贈答用にも大変喜ばれます。<br>
+            のし・包装も承っておりますので、お気軽にお申し付けください。
+        </p>
+    </div>
+{% endblock %}

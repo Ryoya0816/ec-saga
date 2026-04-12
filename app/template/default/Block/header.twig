@@ -1,0 +1,46 @@
+{#
+This file is part of EC-CUBE
+
+Copyright(c) EC-CUBE CO.,LTD. All Rights Reserved.
+
+http://www.ec-cube.co.jp/
+
+For the full copyright and license information, please view the LICENSE
+file that was distributed with this source code.
+#}
+<style>
+    .ec-headerRole__title .ec-headerTitle__title a {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-size: 28px;
+        letter-spacing: 3px;
+        color: #8B7355;
+        text-decoration: none;
+    }
+    .ec-headerRole__title .ec-headerTitle__subtitle {
+        font-size: 11px;
+        color: #aaa;
+        letter-spacing: 2px;
+        margin-top: 2px;
+    }
+    .ec-headerNaviRole {
+        border-bottom: 1px solid #E8E2D9;
+    }
+</style>
+<div class="ec-headerNaviRole">
+    <div class="ec-headerNaviRole__left">
+        <div class="ec-headerNaviRole__search">
+            {{ render(path('block_search_product')) }}
+        </div>
+        <div class="ec-headerRole__navSP">
+            {{ include('Block/nav_sp.twig') }}
+        </div>
+    </div>
+    <div class="ec-headerNaviRole__right">
+        <div class="ec-headerNaviRole__nav">
+            {{ include('Block/login.twig') }}
+        </div>
+        <div class="ec-headerRole__cart">
+            {{ include('Block/cart.twig') }}
+        </div>
+    </div>
+</div>

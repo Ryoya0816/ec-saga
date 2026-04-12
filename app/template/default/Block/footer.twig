@@ -1,0 +1,64 @@
+{#
+This file is part of EC-CUBE
+
+Copyright(c) EC-CUBE CO.,LTD. All Rights Reserved.
+
+http://www.ec-cube.co.jp/
+
+For the full copyright and license information, please view the LICENSE
+file that was distributed with this source code.
+#}
+<style>
+    .ec-footerRole {
+        background: #3E3529;
+        color: #D4C8B8;
+    }
+    .ec-footerNavi__link a {
+        color: #D4C8B8 !important;
+    }
+    .ec-footerNavi__link a:hover {
+        color: #FAF8F5 !important;
+    }
+    .ec-footerTitle__logo a {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-size: 22px;
+        letter-spacing: 3px;
+        color: #D4C8B8 !important;
+    }
+    .ec-footerTitle__copyright {
+        color: #8B7355 !important;
+        font-size: 11px;
+    }
+    .saga-footer-tagline {
+        text-align: center;
+        padding: 20px 0 0;
+        font-size: 12px;
+        letter-spacing: 2px;
+        color: #8B7355;
+    }
+</style>
+<div class="ec-footerRole">
+    <div class="ec-footerRole__inner">
+        <p class="saga-footer-tagline">佐賀の「本当にいいもの」を、あなたの食卓へ</p>
+        <ul class="ec-footerNavi">
+            <li class="ec-footerNavi__link">
+                <a href="{{ url('help_about') }}">{{ 'front.block.footer.about_us'|trans }}</a>
+            </li>
+            <li class="ec-footerNavi__link">
+                <a href="{{ url('help_privacy') }}">{{ 'front.block.footer.privacy_policy'|trans }}</a>
+            </li>
+            <li class="ec-footerNavi__link">
+                <a href="{{ url('help_tradelaw') }}">{{ 'front.block.footer.act_on_specified_commercial_transactions'|trans }}</a>
+            </li>
+            <li class="ec-footerNavi__link">
+                <a href="{{ url('contact') }}">{{ 'front.block.footer.inquiry'|trans }}</a>
+            </li>
+        </ul>
+        <div class="ec-footerTitle">
+            <div class="ec-footerTitle__logo">
+                <a href="{{ url('homepage') }}">{{ BaseInfo.shop_name }}</a>
+            </div>
+            <div class="ec-footerTitle__copyright">copyright &copy; {{ BaseInfo.shop_name }} all rights reserved.</div>
+        </div>
+    </div>
+</div>
