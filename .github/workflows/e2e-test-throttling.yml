@@ -139,7 +139,7 @@ jobs:
 
       - name: setup-chromedriver
         if: steps.chromedriver-cache.outputs.cache-hit != 'true'
-        uses: nanasess/setup-chromedriver@5c1220e385aca82610aa6fc7cdf1429306d50f9d  # master
+        uses: nanasess/setup-chromedriver@b08aea51a52355c1bdeeca6dae4726a3a131c75d  # master
 
       - name: Cache apt packages
         uses: awalsh128/cache-apt-pkgs-action@acb598e5ddbc6f68a970c5da0688d2f3a9f04d05  # latest
